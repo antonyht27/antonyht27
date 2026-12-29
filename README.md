@@ -12,7 +12,7 @@ I build custom Odoo modules, integrate external services and migrate ERP systems
 ---
 
 <p align="center">
-  <a href="https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+is%3Amerged+author%3Aantonyht27"><img src="https://www.odoo-community.org/web/image/4692462-e76b562a/Contributor%20Badge%20Medium.png" alt="OCA Contributor — Odoo Community Association" height="64"></a>
+  <a href="https://github.com/search?q=org%3AOCA+author%3Aantonyht27&amp;type=commits"><img src="https://www.odoo-community.org/web/image/4692462-e76b562a/Contributor%20Badge%20Medium.png" alt="OCA Contributor — Odoo Community Association" height="64"></a>
   <br>
-  <a href="https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+is%3Amerged+author%3Aantonyht27">My OCA contributions</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/antonyht/">LinkedIn</a>
+  <a href="https://github.com/search?q=org%3AOCA+author%3Aantonyht27&amp;type=commits">My OCA contributions</a> &nbsp; · &nbsp; <a href="https://github.com/search?q=org%3AOCA+author%3Aantonyht27&amp;type=pullrequests">Pull requests</a> &nbsp; · &nbsp; <a href="https://github.com/search?q=org%3AOCA+reviewed-by%3Aantonyht27&amp;type=pullrequests">Reviews</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/antonyht/">LinkedIn</a>
 </p>
