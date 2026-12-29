@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
   <title id="t">Antony Herrera — Odoo Developer</title>
-  <desc id="d">Cabecera del perfil: Odoo Developer. Módulos a medida, integraciones y migraciones entre versiones de Odoo, de la 8.0 a la 19.0.</desc>
+  <desc id="d">Custom modules, migrations and cloud deployments for Odoo 8.0 through 19.0.</desc>
   <!--
     Paleta (esquema tetrádico a partir del color de la camisa de la foto de perfil):
       vino      #240A0E · #61222C (camisa, tono 350°) · #8F2D3D
@@ -42,7 +42,7 @@
   <!-- Texto -->
   <text x="52" y="62" font-size="14" font-weight="700" letter-spacing="3.5" fill="#2FDABF">ODOO DEVELOPER</text>
   <text x="50" y="122" font-size="54" font-weight="700" fill="#FFFFFF">Antony Herrera</text>
-  <text x="52" y="160" font-size="20" fill="#F1EDDA">Módulos a medida · Integraciones · Migraciones</text>
+  <text x="52" y="160" font-size="20" fill="#F1EDDA">Custom modules · ERP migrations · Cloud infrastructure</text>
 
   <!-- Versiones de Odoo -->
   <line x1="58" y1="206" x2="498" y2="206" stroke="url(#line)" stroke-width="2"/>
