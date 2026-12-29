@@ -2,24 +2,30 @@
   <img src="./header.svg" alt="Antony Herrera — Odoo Developer. Python, PostgreSQL, módulos a medida y migraciones de Odoo 8.0 a 19.0." width="100%">
 </p>
 
-**Desarrollador Odoo (Odoo Developer) especializado en backend con Python y PostgreSQL.** Diseño y desarrollo módulos a medida, migro instalaciones entre versiones y mantengo Odoo en producción, con experiencia desde la versión 8.0 hasta la 19.0. Contribuyo a la Odoo Community Association (OCA).
+**Desarrollador Odoo (Odoo Developer) · Python · PostgreSQL**
 
-**Foco actual:** migración de módulos a Odoo 19.0 y despliegue de Odoo en contenedores.
+Convierto procesos de negocio en módulos Odoo y los llevo hasta producción. Trabajo el ciclo completo: análisis de requisitos, desarrollo a medida, migraciones entre versiones (de la 8.0 a la 19.0), despliegue en contenedores y operación.
 
-## Competencias técnicas
+## Stack tecnológico
+
+<p>
+  <img src="https://img.shields.io/badge/Odoo-61222C?style=for-the-badge&logo=odoo&logoColor=F6EEF0" alt="Odoo">
+  <img src="https://img.shields.io/badge/Python-61222C?style=for-the-badge&logo=python&logoColor=F6EEF0" alt="Python">
+  <img src="https://img.shields.io/badge/PostgreSQL-61222C?style=for-the-badge&logo=postgresql&logoColor=F6EEF0" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/JavaScript-61222C?style=for-the-badge&logo=javascript&logoColor=F6EEF0" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Docker-61222C?style=for-the-badge&logo=docker&logoColor=F6EEF0" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-61222C?style=for-the-badge&logo=kubernetes&logoColor=F6EEF0" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Google%20Cloud-61222C?style=for-the-badge&logo=googlecloud&logoColor=F6EEF0" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/Git-61222C?style=for-the-badge&logo=git&logoColor=F6EEF0" alt="Git">
+</p>
+
+## Áreas de experiencia
 
 | Área | Experiencia |
 |---|---|
-| **Desarrollo Odoo** | Módulos a medida, ORM, vistas XML, informes QWeb, JavaScript |
-| **Migraciones** | Entre versiones de Odoo, de la 8.0 a la 19.0, incluidos módulos de la OCA |
+| **Desarrollo a medida** | Módulos Odoo, ORM, vistas XML, informes QWeb, JavaScript |
+| **Migraciones** | Entre versiones de Odoo, de la 8.0 a la 19.0 |
 | **Áreas funcionales** | Contabilidad y facturación, proyectos y partes de horas (timesheets), inventario y logística, TPV (Point of Sale), localización española |
-| **Backend e integraciones** | Python, PostgreSQL, APIs REST (FastAPI), informes financieros (MIS Builder) |
-| **Infraestructura** | Docker, Linux, Google Cloud, Kubernetes |
+| **Integraciones** | APIs REST (FastAPI), informes financieros (MIS Builder) |
+| **Infraestructura** | Despliegue y operación con Docker, Linux, Google Cloud y Kubernetes |
 | **Calidad de código** | Git, revisión de código (code review), pre-commit, estándares OCA |
-
-## Contribuciones open source
-
-- **[OCA/l10n-spain](https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+author%3Aantonyht27)** — localización española de Odoo. Migración a 19.0 de `l10n_es_partner_mercantil` y `l10n_es_atc`.
-- **[sygel-technology/sy-partner-contact](https://github.com/sygel-technology/sy-partner-contact/pull/18)** — migración a 12.0 de `partner_contact_old_acc_number`.
-
-[Todos mis pull requests públicos](https://github.com/search?q=author%3Aantonyht27+is%3Apr+is%3Apublic&type=pullrequests)
