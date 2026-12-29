@@ -4,25 +4,15 @@ I build custom Odoo modules, integrate external services and migrate ERP systems
 
 <img src="./highlights.svg" alt="8+ years in ERP development · Odoo 8.0 to 19.0 · OCA contributor" width="100%">
 
-## Selected work
+<p align="center">
+  <strong>Development</strong> &nbsp; Odoo · Python · PostgreSQL · JavaScript<br>
+  <strong>Infrastructure</strong> &nbsp; Google Cloud · Docker · Kubernetes
+</p>
 
-**Spanish localization · Odoo Community Association**
+---
 
-I migrated two modules to Odoo 19. Both pull requests were merged into [OCA/l10n-spain](https://github.com/OCA/l10n-spain).
-
-- [Canary Islands tax reporting · #5023](https://github.com/OCA/l10n-spain/pull/5023) — The base module for tax forms filed with the Canary Islands Tax Agency.
-- [Commercial registry details · #5029](https://github.com/OCA/l10n-spain/pull/5029) — Adds Spanish commercial registry fields to company records in Odoo.
-
-**[OpenDrive · Point of Sale](https://github.com/antonyht27/opendrive/pull/1)**
-
-I extended Odoo 15’s point of sale in Python and JavaScript, working on order processing, the payment screen and customer data.
-
-## Tools I use
-
-| Area | Technologies |
-| --- | --- |
-| ERP development | Odoo, Python, JavaScript, PostgreSQL |
-| Infrastructure | Google Cloud, Docker, Kubernetes |
-| Collaboration | Git, GitHub, Odoo Community Association |
-
-[Connect on LinkedIn](https://www.linkedin.com/in/antonyht/) · [View my merged OCA pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aantonyht27+org%3AOCA)
+<p align="center">
+  <a href="https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+is%3Amerged+author%3Aantonyht27"><img src="https://www.odoo-community.org/web/image/4692462-e76b562a/Contributor%20Badge%20Medium.png" alt="OCA Contributor — Odoo Community Association" height="64"></a>
+  <br>
+  <a href="https://github.com/OCA/l10n-spain/pulls?q=is%3Apr+is%3Amerged+author%3Aantonyht27">My OCA contributions</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/antonyht/">LinkedIn</a>
+</p>
